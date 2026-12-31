@@ -1,0 +1,12 @@
+{
+  "name": "forkplay-platform",
+  "version": "1.0.0",
+  "description": "ForkPlay Gaming Platform with built-in server and sandbox",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
